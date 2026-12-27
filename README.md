@@ -12,7 +12,7 @@
 
 ## 환경
 - VirtualBox
-- Ubuntu 22.04 (Attack / Target)
+- Ubuntu 26.04 (Attack / Target)
 - 호스트 전용 네트워크
 
 ## 진행 상황
