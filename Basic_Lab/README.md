@@ -24,7 +24,7 @@
      <img width="1051" height="153" alt="타겟 포트 스캔" src="https://github.com/user-attachments/assets/f6f1862f-28bc-4c18-a1d7-0719072a7980" />
 
    -  Target의 서비스 버전 확인
-     <img width="1108" height="185" alt="nmap 서비스 버전 확인" src="https://github.com/user-attachments/assets/22112d05-83c6-48fb-9be3-897f0e62975d" />
+     <img width="1207" height="198" alt="target 서비스 확인" src="https://github.com/user-attachments/assets/e10fb6da-723b-4ae6-ac47-795ce890d303" />
 
 
  <!-- 여기에 포트스캔 결과 스크린샷 -->
