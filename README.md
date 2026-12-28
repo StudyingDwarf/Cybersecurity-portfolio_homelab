@@ -9,6 +9,7 @@
 |------|------|
 | [Basic_Lab](./Basic_Lab) | 홈랩 구성, Nmap 스캔, SSH 로그인 시도, 로그 확인, Hydra 테스트 |
 | [Scripts](./Scripts) | 로그 분석을 위한 간단한 Python 스크립트 |
+| [Packet_Capture](./Packet_Capture) | 패킷 분석을 위한 실습 |
 
 ## 환경
 - VirtualBox
